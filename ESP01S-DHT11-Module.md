@@ -7,7 +7,7 @@
 ## About ESP01S DHT11 Shield
 
 - DHT11 is the temperature and humidity sensor
-- Can be controlled by esp01/s esp8266 wifi modules [esp01 not included]
+- Can be controlled by esp01s [esp8266] wifi modules
 - Support 3.7 -12v DC supply
 - Measurement range: 20-90% RH, 0 to 50 Degrees Celsius
 - Accuracy of measurement: Temperature: +/-2 Degrees Celsius Humidity +/- 5% RH
