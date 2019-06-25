@@ -1,1 +1,1 @@
-Welcome to the ESP8266 wiki!
+The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontroller capability produced by manufacturer Espressif Systems in Shanghai, China. [Learn More](https://en.wikipedia.org/wiki/ESP8266)
