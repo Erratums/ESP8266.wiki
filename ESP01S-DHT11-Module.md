@@ -27,6 +27,6 @@ _Once ESP8266 is installed in Arduino, we need to install 2 libraries_
 ![Install DHT Library](https://github.com/Erratums/ESP01-DHT-Module/blob/master/images/dht_lib_install.png)
 
 ## Sample Code
-You can get sample code from our [Github repository](https://github.com/Erratums/ESP01-DHT-Module)
+You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01S-DHT11)
 
-[Download sample code](https://github.com/Erratums/ESP01-DHT-Module/blob/master/ESP01S-DHT11/ESP01S-DHT11.ino)
+[Download sample code](https://github.com/Erratums/ESP8266/blob/master/ESP01S-DHT11/ESP01S-DHT11.ino)
