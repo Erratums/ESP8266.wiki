@@ -4,7 +4,7 @@
 - [Buy from our store](https://erratums.com/ocart2/index.php?route=product/product&product_id=79)
 - [Buy from Amazon](https://www.amazon.in/dp/B07S34F378?m=A3HAGIAPX2OISQ)
 
-## About ESP01s WIFI Wireless DHT11 Temperature Humidity Sensor Module
+## About ESP01S DHT11 Shield
 
 - DHT11 is the temperature and humidity sensor
 - Can be controlled by esp01/s esp8266 wifi modules [esp01 not included]
