@@ -14,4 +14,17 @@
 
 ## Programming esp01s from Arduino IDE
 * Once the driver software is installed properly, plug the esp01s to programmer 
+* Slide the switch to `prog` mode
 * Connect the programmer to USB
+* If the driver is installed properly, your computer detect USB device. You can see this USB listed in the ports    
+
+* ![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-prog-usb-port-arduino_ide.png)
+
+* Select this port 
+* Then select the `Generic ESP8266 Module` from the `Board Manager` as shown below   
+
+* ![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-prog-usb-gen_esp8266-sel-arduino_ide.png)
+
+* Your settings should look like this. [Port might be different in your computer]    
+
+* ![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-prog-usb-gen_esp8266-arduino_ide.png)
