@@ -14,7 +14,7 @@
 
 ## How to program ?
 
-> If you don't know how to install ESP8266 into Arduino IDE, please refer this link. [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
+> If you don't know how to install ESP8266 into Arduino IDE, please refer this link.  [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
 
 _Once ESP8266 is installed in Arduino, we need to install 2 libraries_
 * Unified Sensor Library
