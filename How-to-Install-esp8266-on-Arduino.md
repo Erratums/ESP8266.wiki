@@ -6,7 +6,7 @@
 - _If you already have some text in it, paste in new line_
 - Click OK on both windows
 
-![Arduino ESP8266 Steps 1.png](https://github.com/Erratums/ESP8266/blob/master/images/arduino_esp8266_steps_1.png)
+[![Arduino ESP8266 Steps 1.png](https://github.com/Erratums/ESP8266/blob/master/images/arduino_esp8266_steps_1.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/arduino_esp8266_steps_1.png)
 
 ***
 Once this is done, we need to install **ESP8266** from **Board Manager**
@@ -17,4 +17,4 @@ Once this is done, we need to install **ESP8266** from **Board Manager**
  > The latest version seems to have some problems, so we are using version 2.5.0
 ***
 
-![Arduino ESP8266 Steps 2.png](https://github.com/Erratums/ESP8266/blob/master/images/arduino_esp8266_steps_2.png)
+[![Arduino ESP8266 Steps 2.png](https://github.com/Erratums/ESP8266/blob/master/images/arduino_esp8266_steps_2.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/arduino_esp8266_steps_2.png)
