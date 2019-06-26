@@ -14,6 +14,8 @@
 * **Note**: *The `GPIO0` of `ESP01` should be pulled high to enter to program mode. This is what the switch on the programmer is doing. **So if you want to program `ESP01` again, remove the programmer from USB and re-plug it**. If you try to program continuously without re-plugging the programmer, you cannot upload the code*
 
 ## Programming esp01s from Arduino IDE
+  > If you don't know how to install ESP8266 into Arduino IDE, please refer this link   
+  > [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
 * Once the driver software is installed properly, plug the esp01s to programmer 
 * Slide the switch to `prog` mode
 * Connect the programmer to USB
