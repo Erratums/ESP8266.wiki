@@ -3,7 +3,8 @@
 * [Visit our site](https://erratums.com)   
 * [Visit our online store](https://erratums.com/ocart2)
 * [Visit our Amazon store](https://www.amazon.in/s?me=A3HAGIAPX2OISQ)
-*** 
+### Social Media   
 * [Facebook Page](https://facebook.com/erratums)  
 * [Instagram Page](http://instagram.com/erratum.solutions)    
+### Contact us   
 * [Quick Support](https://chat.erratums.com)
