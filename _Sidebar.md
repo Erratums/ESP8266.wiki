@@ -4,6 +4,6 @@
 * [Visit our online store](https://erratums.com/ocart2)
 * [Visit our Amazon store](https://www.amazon.in/s?me=A3HAGIAPX2OISQ)
 *** 
-[Facebook Page](https://facebook.com/erratums)  
-[Instagram Page](http://instagram.com/erratum.solutions)    
-[Quick Support](https://chat.erratums.com)
+* [Facebook Page](https://facebook.com/erratums)  
+* [Instagram Page](http://instagram.com/erratum.solutions)    
+* [Quick Support](https://chat.erratums.com)
