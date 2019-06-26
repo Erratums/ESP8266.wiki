@@ -9,5 +9,5 @@ The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontro
 > Click on image to buy online
 
 ## Learn more about ESP8266 based modules/shields    
-[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-progrm.png)](https://github.com/Erratums/ESP8266/wiki/How-to-program-ESP01S)     [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01s-dht11.png)](https://github.com/Erratums/ESP8266/wiki/ESP01S-DHT11-Module)    
+[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-progrm.png)](https://github.com/Erratums/ESP8266/wiki/How-to-program-ESP01S)     [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01s-dht11.png)](https://github.com/Erratums/ESP8266/wiki/ESP01S-DHT11-Module)     [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-1.png)](https://github.com/Erratums/ESP8266/wiki/Single-Channel-Relay-Module)    
 > Click on image for details    
