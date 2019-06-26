@@ -20,7 +20,7 @@
 
 Now we can upload the sample code to ESP01S
 ### Sample Code
-You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch)   
+You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch/Basic)   
 * This is a simple code using which you can control the relay via WiFi
 * Once the code is uploaded, connect the esp01 to the relay module and power on relay module 
 * You will notice a new WiFi network `ES-1CH-Relay`, connect to that network using password `trytest123`
