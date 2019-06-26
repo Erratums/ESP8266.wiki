@@ -11,7 +11,7 @@
 * The above device has 2 modes which can be adjusted using the slide switch 
   * Programming Mode
   * Development Mode
-* **Note**: *The `GPIO0` of `ESP01` should be pulled high to enter to program mode. This is what the switch on the programmer is doing. So if you want to program `ESP01` again, remove the programmer from USB and re-plug it. If you try to program continuously without re-plugging the programmer, you cannot upload the code*
+* **Note**: *The `GPIO0` of `ESP01` should be pulled high to enter to program mode. This is what the switch on the programmer is doing. **So if you want to program `ESP01` again, remove the programmer from USB and re-plug it**. If you try to program continuously without re-plugging the programmer, you cannot upload the code*
 
 ## Programming esp01s from Arduino IDE
 * Once the driver software is installed properly, plug the esp01s to programmer 
