@@ -19,7 +19,8 @@
 > [**How to program ESP01S**](How-to-program-ESP01S)
 
 Now we can upload the sample code to ESP01S
-### Sample Code
+
+### Sample Code [Basic]
 You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch/Basic)   
 * This is a simple code using which you can control the relay via WiFi
 * Once the code is uploaded, connect the esp01 to the relay module and power on relay module 
@@ -28,3 +29,10 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 * You will see the page as below. You can control the relay through this page    
 
 * [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software.jpeg)](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software.jpeg)
+
+### Sample Code [MQTT]
+You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch/MQTT)   
+* Using this code you can control relay module from any where through internet 
+* This can only be used for testing. We are using free MQTT server from [HIVEMQ](http://www.hivemq.com)
+* Once the code is uploaded, you can use our test client page [MQTT Smart Switch](https://erratums.com/projects/sample/mqttClient/MQTTTest.html) to switch relay 
+* If you have changed the `Topic Name` in the code, then use that name here 
