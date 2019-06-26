@@ -36,3 +36,5 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 * This can only be used for testing. We are using free MQTT server from [HIVEMQ](http://www.hivemq.com)
 * Once the code is uploaded, you can use our test client page [MQTT Smart Switch](https://erratums.com/projects/sample/mqttClient/MQTTTest.html) to switch relay 
 * If you have changed the `Topic Name` in the code, then use that name here 
+
+* [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt.jpeg)](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
