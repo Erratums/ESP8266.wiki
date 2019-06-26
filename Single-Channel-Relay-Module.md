@@ -1,2 +1,23 @@
-## ESP01 based single channel relay module 
-[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-1.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=70)     [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-2.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=70)
+[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-1.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=70)     [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-2.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=70)   
+
+### Buy online now
+- [Buy from our store](https://erratums.com/ocart2/index.php?route=product/product&product_id=70)
+- [Buy from Amazon](https://www.amazon.in/dp/B07P2D2Q87?m=A3HAGIAPX2OISQ)
+
+## About Relay Module
+* This is an esp01/s based relay module. 
+* This version of board support both esp01 and esp01s 
+* It's using Optocoupler 
+* 5v working voltage 
+
+## How to program ?
+
+> If you don't know how to install ESP8266 into Arduino IDE, please refer this link   
+> [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
+
+>If you don't know how to program ESP01S, please refer this link   
+> [**How to program ESP01S**](How-to-program-ESP01S)
+
+Now we can upload the sample code to ESP01S
+### Sample Code
+You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch)
