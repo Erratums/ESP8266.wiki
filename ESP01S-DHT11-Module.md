@@ -1,4 +1,4 @@
-[![](https://erratums.com/ocart2/image/cache/catalog/DHT11-500x500.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=79)
+[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01s-dht11.png)](https://erratums.com/ocart2/index.php?route=product/product&product_id=79)
 
 ### Buy online now
 - [Buy from our store](https://erratums.com/ocart2/index.php?route=product/product&product_id=79)
