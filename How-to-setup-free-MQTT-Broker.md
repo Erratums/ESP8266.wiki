@@ -8,4 +8,5 @@
 1. The attracting features they have are 
    1. You can created multiple token [usernames] with different type of access limits. Means you can create a username which can only have read access 
    1. They have both public and private channels 
-   1. They have an awesome dashboard, you can create UI 
+   1. They have an awesome dashboard, you can create UI very easily. [Learn more](https://beebotte.com/docs/dash)
+   1. [![](https://github.com/Erratums/ESP8266/tree/master/images/beebotte-dash.png)](https://beebotte.com)
