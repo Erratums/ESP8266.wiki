@@ -31,6 +31,9 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 * [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software.jpeg)](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software.jpeg)
 
 ### Sample Code [MQTT]
+> If you don't know how to install MQTT library on Arduino, please refer this link   
+> [**How to Install MQTT library on Arduino**](How-to-Install-MQTT-library-on-Arduino)
+
 You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch/MQTT)   
 * Using this code you can control relay module from any where through internet 
 * This can only be used for testing. We are using free MQTT server from [HIVEMQ](http://www.hivemq.com)
