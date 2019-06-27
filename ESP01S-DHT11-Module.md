@@ -35,4 +35,4 @@ Now we can upload the sample code to ESP01S
 ### Sample Code
 You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01S-DHT11)
 
-[Download sample code](https://github.com/Erratums/ESP8266/blob/master/ESP01S-DHT11/Basic/ESP01S-DHT11.ino)
+[Download sample code](https://github.com/Erratums/ESP8266/blob/master/ESP01S-DHT11/Basic/Basic.ino)
