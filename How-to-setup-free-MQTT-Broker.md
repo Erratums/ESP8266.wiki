@@ -10,3 +10,14 @@
    1. They have both public and private channels 
    1. They have an awesome dashboard, you can create UI very easily. [Learn more](https://beebotte.com/docs/dash)
    1. [![](https://github.com/Erratums/ESP8266/blob/master/images/beebotte-dash.png)](https://beebotte.com)
+
+### How to setup MQTT Broker   
+1. Register an account [here](https://beebotte.com/register)
+1. Once registered, login and go to channels and click create new 
+1. Give a name to your channel
+1. If you see and item under `Configured Resources`, remove it [click cross at end]
+1. Click `create channel` to save 
+1. Go to `Account Settings` => `Access Management`
+1. Click `Create new token`
+1. ![](https://github.com/Erratums/ESP8266/blob/master/images/beebotte-create-token.png)
+1. This should be used as both username and password in arduinoArduino code  
