@@ -20,4 +20,4 @@
 1. Go to `Account Settings` => `Access Management`
 1. Click `Create new token`
 1. ![](https://github.com/Erratums/ESP8266/blob/master/images/beebotte-create-token.png)
-1. This should be used as both username and password in arduinoArduino code  
+1. This token should be used as both username and password in arduinoArduino code  
