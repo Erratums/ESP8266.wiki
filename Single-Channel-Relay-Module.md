@@ -32,11 +32,14 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 
 ### Sample Code [MQTT]
 > If you don't know how to install MQTT library on Arduino, please refer this link   
-> [**How to Install MQTT library on Arduino**](How-to-Install-MQTT-library-on-Arduino)
+> [**How to Install MQTT library on Arduino**](How-to-Install-MQTT-library-on-Arduino)    
+
+> **If you are interested to setup your own MQTT Broker**, please refer this link   
+> [**How to setup free MQTT Broker**](https://github.com/Erratums/ESP8266/wiki/How-to-setup-free-MQTT-Broker)
 
 You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP01-Relay-Module-1Ch/MQTT)   
 * Using this code you can control relay module from any where through internet 
-* This can only be used for testing. We are using free MQTT server from [HIVEMQ](http://www.hivemq.com)
+* This can only be used for non commercial propose. We are using free MQTT server from [Beebotte](https://beebotte.com)
 * Once the code is uploaded, you can use our test client page [MQTT Smart Switch](https://erratums.com/projects/sample/mqttClient/MQTTTest.html) to switch relay 
 * If you have changed the `Topic Name` in the code, then use that name here 
 
