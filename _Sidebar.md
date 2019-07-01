@@ -1,6 +1,6 @@
 [![](https://github.com/Erratums/ESP8266/blob/master/images/logo-large.png)](https://erratums.com)
 
-<a href="https://erratums.com" target="blank">Test</a>
+<a href="https://erratums.com" target="_blank">Test</a>
 
 ## Erratum Solutions
 * [Visit our site](https://erratums.com)   
