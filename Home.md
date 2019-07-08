@@ -13,9 +13,8 @@ The ESP8266 is a low-cost Wi-Fi microchip with full TCP/IP stack and microcontro
 |**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=59), [Amazon](https://www.amazon.in/dp/B07LCHS2MM?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&path=66_68&product_id=63), [Amazon](https://www.amazon.in/dp/B07P7WWGS1?m=A3HAGIAPX2OISQ)|
 
 ## Learn more about ESP8266 based modules/shields    
-|||| 
-| - | - | - |
 |[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-progrm.png)](https://github.com/Erratums/ESP8266/wiki/How-to-program-ESP01S)|[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01s-dht11.png)](https://github.com/Erratums/ESP8266/wiki/ESP01S-DHT11-Module)|[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-1.png)](https://github.com/Erratums/ESP8266/wiki/Single-Channel-Relay-Module)|
+| - | - | - |
 |**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=82), [Amazon](https://www.amazon.in/dp/B07SGGGX9H?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=79), [Amazon](https://www.amazon.in/dp/B07S34F378?m=A3HAGIAPX2OISQ)|**Buy from** [store](https://erratums.com/ocart2/index.php?route=product/product&product_id=70), [Amazon](https://www.amazon.in/dp/B07P2D2Q87?m=A3HAGIAPX2OISQ)|     
       
 > Click on image for details    
