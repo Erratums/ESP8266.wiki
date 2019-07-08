@@ -1,1 +1,3 @@
-by [Erratum Solutions](https://erratums.com)
+
+***   
+Erratum Solutions™ © 2019
