@@ -1,1 +1,1 @@
-Erratum Solutions™ © 2019
+by [Erratum Solutions](https://erratums.com/ocart2)
