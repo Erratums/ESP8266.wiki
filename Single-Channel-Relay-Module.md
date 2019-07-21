@@ -44,3 +44,5 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 * If you have changed the `Topic Name` in the code, then use that name here 
 
 * [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt.jpeg)](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
+* You can also control the relay and change settings by connecting to Hotspot [192.168.4.1]
+*[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt-server.png)](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt-server.png)
