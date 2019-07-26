@@ -15,7 +15,7 @@
 
 ## Programming esp01s from Arduino IDE
   > If you don't know how to install ESP8266 into Arduino IDE, please refer this link   
-  > [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
+  > [**_How to install ESP8266 in Arduino_**](How-to-Install-esp8266-on-Arduino)
 * Once the driver software is installed properly, plug the esp01s to programmer 
 * Slide the switch to `prog` mode
 * Connect the programmer to USB
