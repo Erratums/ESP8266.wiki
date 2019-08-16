@@ -2,7 +2,7 @@
 ## Erratum Solutions
 * [Visit our site](https://erratums.com)   
 * [Visit our online store](https://erratums.com/ocart2)
-* [Visit our Amazon store](https://www.amazon.in/s?me=A3HAGIAPX2OISQ)
+* [Visit our Amazon store](https://www.amazon.in/erratumsolutions)
 ### Social Media   
 * [Facebook Page](https://facebook.com/erratums)  
 * [Instagram Page](http://instagram.com/erratum.solutions)    
