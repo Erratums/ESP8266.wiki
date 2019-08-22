@@ -21,7 +21,18 @@
 >If you don't know how to program ESP01S, please refer this link   
 > [**How to program ESP01S**](How-to-program-ESP01S)
 
-Now we can upload the sample code to the module
+Now we can upload the sample code to the module. For that we need 
+* USB to TTL converter. You can buy it [here](https://erratums.com/ocart2/index.php?route=product/product&product_id=65).
+* External Power Supply [Tested with 12v]
+* Connect the power supply to board
+* Connect Rx/Tx to Tx/Rx of TTL converter
+* Connect ground of board to ground of TTL converter
+* No need to connect Vcc to TTL converter. We are already using external power supply
+* Connect TTL converter to computer and upload the code 
+> Select board type ESP8266 Generic       
+
+|[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-1.JPG)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-1.JPG)|[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-2.JPG)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-2.JPG)|
+|-|-|
 
 ### Sample Code [Basic]
 You can get sample code from our [Github repository](https://github.com/Erratums/ESP8266/tree/master/ESP8266-Relay-Module-1CH/Basic)   
