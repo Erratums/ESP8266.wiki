@@ -21,7 +21,7 @@
 >If you don't know how to program ESP01S, please refer this link   
 > [**How to program ESP01S**](How-to-program-ESP01S)
 
-### Now we can upload the sample code to the module. For that we need 
+### Now we can upload the sample code to the module    
 * USB to TTL converter. You can buy it [here](https://erratums.com/ocart2/index.php?route=product/product&product_id=65).
 * External Power Supply [Tested with 12v]
 * Connect the power supply to board
