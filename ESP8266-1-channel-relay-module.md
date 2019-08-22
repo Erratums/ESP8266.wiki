@@ -21,7 +21,7 @@
 >If you don't know how to program ESP01S, please refer this link   
 > [**How to program ESP01S**](How-to-program-ESP01S)
 
-### Now we can upload the sample code to the module    
+### Upload code to the module    
 * USB to TTL converter. You can buy it [here](https://erratums.com/ocart2/index.php?route=product/product&product_id=65).
 * External Power Supply [Tested with 12v]
 * Connect the power supply to board
@@ -29,7 +29,7 @@
 * Connect ground of board to ground of TTL converter
 * No need to connect Vcc to TTL converter. We are already using external power supply
 * Connect TTL converter to computer and upload the code 
-> Select board type ESP8266 Generic       
+> **Select board type ESP8266 Generic**       
 
 |[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-1.JPG)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-1.JPG)|[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-2.JPG)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp8266-relay-program-2.JPG)|
 |-|-|
@@ -57,6 +57,6 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 * Once the code is uploaded, you can use our test client page [MQTT Smart Switch](https://erratums.com/projects/sample/mqttClient/MQTTTest.html) to switch relay 
 * If you have changed the `Topic Name` in the code, then use that name here 
 
-* [![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt.jpeg)](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
+* [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt.jpeg)](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
 * You can also control the relay and change settings by connecting to Hotspot [192.168.4.1]
-*[![](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt-server.png)](https://github.com/Erratums/ESP8266/blob/master/images/esp01-relay-1-software-mqtt-server.png)
+*[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)
