@@ -24,7 +24,9 @@
 ---
 **Note: Closing the Jumper will boot the Module in Programming Mode**
 ```diff
-- To program module [ESP8266], we need to close the jumper [P3] as shown in the below Image
+- To program module [ESP8266], we need to close the jumper [P3] 
+- as shown in the below Image
+
 + For normal use, just open or unplug the jumper
 ```
 ---
