@@ -11,7 +11,7 @@
 * Input overcurrent protection
 * 220V 10A relay, one normally open, one normally closed
 * It's using Optocoupler 
-* 5v working voltage 
+* 5v working voltage    
 
 ## How to program ?
 
@@ -19,11 +19,20 @@
 > [**How to install ESP8266 in Arduino**](How-to-Install-esp8266-on-Arduino)
 
 >If you don't know how to program ESP01S, please refer this link   
-> [**How to program ESP01S**](How-to-program-ESP01S)
+> [**How to program ESP01S**](How-to-program-ESP01S)       
+
+---
+**Note: Closing the Jumper will boot the Module in Programming Mode**
+```diff
+- To program module [ESP8266], we need to close the jumper [P3] as shown in the below Image
++ For normal use, just open or unplug the jumper
+```
+---
 
 ### Upload code to the module    
 * USB to TTL converter. You can buy it [here](https://erratums.com/ocart2/index.php?route=product/product&product_id=65).
 * External Power Supply [Tested with 12v]
+* **To program the board, we need to close the jumper P3. You can see in the below image**
 * Connect the power supply to board
 * Connect Rx/Tx to Tx/Rx of TTL converter
 * Connect ground of board to ground of TTL converter
