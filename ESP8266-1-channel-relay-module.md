@@ -21,7 +21,7 @@
   * You can control the device with `Turn On` and `Turn Off` buttons 
   * You can configure **your WiFi router Name and Password here**
   * You can set the **Topic Name** here. This should be a unique `Name` which should be used to control device remotely from our server [here](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
-* **Please Note:** It is not possible to change the Hotspot name or password without [Reprogramming Device](https://github.com/Erratums/ESP8266/wiki/ESP8266-1-channel-relay-module#how-to-use-pre-programmed-module) with [Sample MQTT code](https://github.com/Erratums/ESP8266/wiki/ESP8266-1-channel-relay-module#sample-code-mqtt) 
+* **Please Note:** It is not possible to change the Hotspot name or password without [Reprogramming Device](https://github.com/Erratums/ESP8266/wiki/ESP8266-1-channel-relay-module#how-to-program-) with [Sample MQTT code](https://github.com/Erratums/ESP8266/wiki/ESP8266-1-channel-relay-module#sample-code-mqtt) 
 
 ## How to program ?
 
