@@ -13,6 +13,16 @@
 * It's using Optocoupler 
 * 5v working voltage    
 
+## How to use pre-programmed module
+* Power the device with 12v [DC] power supply 
+* Once it's ON, you will notice a new WiFi network `ES-1CH-Relay`, connect to that network using password `trytest123`
+* Once connected, use your browser [Google Chrome] and go to 192.168.4.1 [there is a chance the IPAddress is different]
+* From this page 
+  * You can control the device with `Turn On` and `Turn Off` buttons 
+  * You can configure **your WiFi router Name and Password here**
+  * You can set the **Topic Name** here. This should be a unique `Name` which should be used to control device remotely from our server [here](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
+* **Please Note:** It is not possible to change the Hotspot name or password without [Reprogramming Device](https://github.com/Erratums/ESP8266/wiki/ESP8266-1-channel-relay-module#sample-code-mqtt) 
+
 ## How to program ?
 
 > If you don't know how to install ESP8266 into Arduino IDE, please refer this link   
@@ -70,4 +80,4 @@ You can get sample code from our [Github repository](https://github.com/Erratums
 
 * [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt.jpeg)](https://erratums.com/projects/sample/mqttClient/MQTTTest.html)
 * You can also control the relay and change settings by connecting to Hotspot [192.168.4.1]
-*[![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)
+* [![](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)](https://raw.githubusercontent.com/Erratums/ESP8266/master/images/esp01-relay-1-software-mqtt-server.png)
